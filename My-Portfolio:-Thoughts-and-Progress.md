@@ -7,4 +7,3 @@ Welcome to the portfolio-website wiki!
 * Add stock images to projects
 * Finalize all viewport sizes for responsiveness
 * Add route transitions between pages
-*
